@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="pt-BR" data-tema="claro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Catálogo de Produtos | AFF Elétrica — Energia Solar</title>
+  <meta name="description" content="Catálogo dinâmico de kits fotovoltaicos, painéis solares, inversores e serviços da AFF Elétrica em Uberaba-MG.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="estilo.css">
+  <script src="app.js" type="module"></script>
+  <script src="catalogo.js" type="module"></script>
+</head>
+<body>
+  <header class="topo">
+    <div class="topo-barra">
+      <h1>AFF Elétrica — Energia Solar</h1>
+      <div class="topo-acoes">
+        <button type="button" id="btn-menu" aria-expanded="false" aria-controls="menu">☰ Menu</button>
+        <button type="button" id="btn-tema" aria-pressed="false">🌙 Tema escuro</button>
+      </div>
+    </div>
+    <nav id="menu" aria-label="Navegação principal" hidden>
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="catalogo.html" aria-current="page">Catálogo</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Catálogo de Soluções Fotovoltaicas</h2>
+
+    <div id="botoes-categoria" class="filtros-cat" role="group" aria-label="Filtrar por categoria"></div>
+
+    <form id="filtros" class="barra-filtros">
+      <label>
+        Buscar:
+        <input type="search" name="busca" placeholder="Nome, marca ou tag...">
+      </label>
+
+      <label>
+        Ordenar por:
+        <select name="ordem">
+          <option value="nome">Nome (A-Z)</option>
+          <option value="menor-preco">Menor preço</option>
+          <option value="maior-preco">Maior preço</option>
+        </select>
+      </label>
+
+      <label><input type="checkbox" name="soEstoque"> Só em estoque</label>
+      <label><input type="checkbox" name="soFavoritos"> Só favoritos</label>
+    </form>
+
+    <p id="resumo" aria-live="polite">Carregando catálogo...</p>
+    <p id="erro" role="alert"></p>
+
+    <ul id="lista" class="grade-catalogo"></ul>
+
+    <template id="tpl-item">
+      <li class="cartao">
+        <div>
+          <h3 class="titulo"></h3>
+          <p class="categoria"></p>
+          <p class="specs"></p>
+          <p class="tags"></p>
+          <p class="preco"></p>
+        </div>
+        <div class="cartao-acoes">
+          <button type="button" class="ver-detalhes">Ver detalhes</button>
+          <button type="button" class="fav" aria-pressed="false">☆ Favoritar</button>
+        </div>
+      </li>
+    </template>
+  </main>
+
+  <dialog id="detalhe">
+    <img src="img/mono.webp" alt="">
+    <h3>Detalhes do item</h3>
+    <p class="dlg-info"></p>
+    <p class="dlg-preco"></p>
+    <form method="dialog">
+      <button type="submit">Fechar</button>
+    </form>
+  </dialog>
+
+  <footer>
+    <p><small>&copy; 2026 AFF Elétrica — Uberaba, MG</small></p>
+  </footer>
+</body>
+</html>

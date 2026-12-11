@@ -1,0 +1,134 @@
+[
+  {
+    "id": 1,
+    "nome": "Kit Fotovoltaico Residencial 3,3 kWp",
+    "categoria": "Kits Solares",
+    "preco": 11500.00,
+    "potenciaW": 3300,
+    "emEstoque": true,
+    "imagem": "img/mono.webp",
+    "tags": ["residencial", "on-grid", "telhado cerâmico"],
+    "especificacoes": { "marca": "Canadian Solar", "garantiaAnos": 25 }
+  },
+  {
+    "id": 2,
+    "nome": "Kit Fotovoltaico Residencial 5,5 kWp",
+    "categoria": "Kits Solares",
+    "preco": 17900.00,
+    "potenciaW": 5500,
+    "emEstoque": true,
+    "imagem": "img/mono.webp",
+    "tags": ["residencial", "on-grid", "economia alta"],
+    "especificacoes": { "marca": "Jinko Solar", "garantiaAnos": 25 }
+  },
+  {
+    "id": 3,
+    "nome": "Kit Comercial 12 kWp Trifásico",
+    "categoria": "Kits Solares",
+    "preco": 36800.00,
+    "potenciaW": 12000,
+    "emEstoque": false,
+    "imagem": "img/poli.webp",
+    "tags": ["comercial", "trifásico", "on-grid"],
+    "especificacoes": { "marca": "Trina Solar", "garantiaAnos": 25 }
+  },
+  {
+    "id": 4,
+    "nome": "Kit Off-Grid Rural 1,1 kWp com Baterias",
+    "categoria": "Kits Solares",
+    "preco": 8900.00,
+    "potenciaW": 1100,
+    "emEstoque": true,
+    "imagem": "img/offgrid.webp",
+    "tags": ["fazenda", "off-grid", "autônomo"],
+    "especificacoes": { "marca": "Intelbras", "garantiaAnos": 12 }
+  },
+  {
+    "id": 5,
+    "nome": "Painel Solar Monocristalino 550W Half-Cell",
+    "categoria": "Painéis",
+    "preco": 680.00,
+    "potenciaW": 550,
+    "emEstoque": true,
+    "imagem": "img/mono.webp",
+    "tags": ["monocristalino", "alta eficiência"],
+    "especificacoes": { "marca": "Canadian Solar", "garantiaAnos": 25 }
+  },
+  {
+    "id": 6,
+    "nome": "Painel Solar Bifacial 600W",
+    "categoria": "Painéis",
+    "preco": 790.00,
+    "potenciaW": 600,
+    "emEstoque": true,
+    "imagem": "img/mono.webp",
+    "tags": ["bifacial", "solo", "comercial"],
+    "especificacoes": { "marca": "JA Solar", "garantiaAnos": 30 }
+  },
+  {
+    "id": 7,
+    "nome": "Painel Solar 155W Policristalino Off-Grid",
+    "categoria": "Painéis",
+    "preco": 340.00,
+    "potenciaW": 155,
+    "emEstoque": true,
+    "imagem": "img/poli.webp",
+    "tags": ["off-grid", "12V", "rural"],
+    "especificacoes": { "marca": "Resun", "garantiaAnos": 12 }
+  },
+  {
+    "id": 8,
+    "nome": "Inversor On-Grid 5kW Monofásico Wi-Fi",
+    "categoria": "Inversores",
+    "preco": 3850.00,
+    "potenciaW": 5000,
+    "emEstoque": true,
+    "imagem": "img/inversores.webp",
+    "tags": ["wi-fi", "2 MPPT", "monofásico"],
+    "especificacoes": { "marca": "Growatt", "garantiaAnos": 10 }
+  },
+  {
+    "id": 9,
+    "nome": "Microinversor 2000W 4 Entradas",
+    "categoria": "Inversores",
+    "preco": 1950.00,
+    "potenciaW": 2000,
+    "emEstoque": false,
+    "imagem": "img/inversores.webp",
+    "tags": ["microinversor", "expansível", "seguro"],
+    "especificacoes": { "marca": "Hoymiles", "garantiaAnos": 15 }
+  },
+  {
+    "id": 10,
+    "nome": "Inversor Híbrido 8kW com Backup",
+    "categoria": "Inversores",
+    "preco": 9400.00,
+    "potenciaW": 8000,
+    "emEstoque": true,
+    "imagem": "img/offgrid.webp",
+    "tags": ["híbrido", "bateria lítio", "nobreak"],
+    "especificacoes": { "marca": "Deye", "garantiaAnos": 10 }
+  },
+  {
+    "id": 11,
+    "nome": "String Box CC/CA 2 Entradas com DPS",
+    "categoria": "Proteção",
+    "preco": 520.00,
+    "potenciaW": 0,
+    "emEstoque": true,
+    "imagem": "img/inversores.webp",
+    "tags": ["DPS", "proteção", "NBR 16690"],
+    "especificacoes": { "marca": "Clamper", "garantiaAnos": 5 }
+  },
+  {
+    "id": 12,
+    "nome": "Limpeza e Manutenção Preventiva de Usina",
+    "categoria": "Serviços",
+    "preco": 450.00,
+    "potenciaW": 0,
+    "emEstoque": true,
+    "imagem": "img/poli.webp",
+    "tags": ["manutenção", "Uberaba", "termografia"],
+    "especificacoes": { "marca": "AFF Energia Solar", "garantiaAnos": 1 }
+  }
+]
